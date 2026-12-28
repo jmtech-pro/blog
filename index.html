@@ -28,7 +28,16 @@
 <section class="how" id="how"><div class="w"><h2>How a project runs</h2><ol><li><h3>Talk</h3><p>Tell us what’s going wrong or what’s coming up.</p></li><li><h3>Look</h3><p>We review the equipment, settings and documents you already have.</p></li><li><h3>Plan</h3><p>You get written options in plain language, including what can wait.</p></li><li><h3>Build and hand over</h3><p>We do the work, test it with you, and leave the documentation behind.</p></li></ol></div></section>
 <section class="about"><div class="w"><h2>About JMTECH</h2><div><p>JMTECH is a technology consulting firm. We work hands-on with firewalls, switching, virtualization and cloud networks.</p><p>The aim is to give smaller organizations and schools the kind of engineering larger ones have in-house, at a scale that suits them.</p></div></div></section>
 <section class="latest"><div class="w"><h2>From the blog</h2><ul class="posts"><li><h3><a href="blog/slow-school-internet.html">Slow internet at school? Find out where before you buy anything</a></h3><p>Five checks that help show whether the problem is the Wi-Fi, the filter, the switches or the line coming in.</p><time datetime="2026-12-28">December 28, 2026</time></li><li><h3><a href="blog/write-down-your-network.html">What to write down about your network before you need it</a></h3><p>A short list for small offices: the details that make an outage easier to fix.</p><time datetime="2026-12-28">December 28, 2026</time></li></ul></div></section>
-<section class="talk" id="contact"><div class="w"><h2>Tell us what you’re dealing with</h2><p>A few lines about your organization and the problem is enough to start.</p><p class="addr">Contact details to be added</p></div></section>
+<section class="talk" id="contact"><div class="w"><h2>Tell us what you’re dealing with</h2><p>A few lines about your organization and the problem is enough to start.</p><form name="contact" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="website">
+<input type="hidden" name="form-name" value="contact">
+<input type="hidden" name="subject" data-remove-prefix value="New message from jmtech.pro (%{submissionId})">
+<p hidden><label>Leave this empty <input name="website" tabindex="-1" autocomplete="off"></label></p>
+<div><label for="c-name">Your name</label><input id="c-name" name="name" autocomplete="name" required></div>
+<div><label for="c-org">Organization (optional)</label><input id="c-org" name="organization" autocomplete="organization"></div>
+<div class="full"><label for="c-email">Email</label><input id="c-email" name="email" type="email" autocomplete="email" required></div>
+<div class="full"><label for="c-msg">What do you need help with?</label><textarea id="c-msg" name="message" rows="6" required></textarea></div>
+<button class="btn" type="submit">Send message</button>
+</form></div></section>
 <script>
 // Pointing at a service lights up its cable in the picture.
 {const scene=document.getElementById('scene');
