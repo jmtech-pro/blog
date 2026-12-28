@@ -27,12 +27,13 @@ a{color:var(--net);text-underline-offset:3px}
 .scene{display:block;width:100%;height:auto}
 .scene .cable{fill:none;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;transition:opacity .2s}
 .scene[data-on] .cable{opacity:.13}
-.scene[data-on=net] .net,.scene[data-on=sec] .sec,.scene[data-on=edu] .edu,.scene[data-on=srv] .srv,.scene[data-on=cld] .cld,.scene[data-on=mon] .mon{opacity:1;stroke-width:8;stroke-dasharray:16 9;animation:run .7s linear infinite}
+.scene[data-on=net] .net,.scene[data-on=sec] .sec,.scene[data-on=edu] .edu,.scene[data-on=srv] .srv,.scene[data-on=cld] .cld,.scene[data-on=mon] .mon,.scene[data-on=ai] .ai{opacity:1;stroke-width:8;stroke-dasharray:16 9;animation:run .7s linear infinite}
 @keyframes run{to{stroke-dashoffset:-25}}
 section{padding-block:clamp(48px,7vw,84px)}
 .svc{padding-top:44px}
 .svc ul{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 40px}
 .svc li{display:grid;gap:8px;align-content:start}
+.svc li:last-child{grid-column:1/-1}
 .svc h3{display:flex;align-items:center;gap:12px}
 .svc svg{width:44px;height:22px;flex:none}
 .who{background:var(--ink);color:#fff}
