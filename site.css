@@ -1,0 +1,70 @@
+/* JMTECH. Colours: school-bus yellow ground, ink, white, and patch-cable colours. */
+@font-face{font-family:Overpass;src:url(overpass.woff2) format('woff2');font-weight:100 900;font-display:swap}
+:root{color-scheme:light;--bus:#ffc72c;--ink:#1b2230;--soft:#4b5465;--rule:#d5d9e0;--net:#1557d0}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:#fff;color:var(--ink);font:400 17px/1.6 Overpass,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.1;margin:0;text-wrap:balance;letter-spacing:-.015em}
+h1{font-size:clamp(2.1rem,5.2vw,3.6rem);font-weight:900}
+h2{font-size:clamp(1.65rem,3.2vw,2.3rem);font-weight:800}
+h3{font-size:1.25rem;font-weight:800}
+p{margin:0;max-width:66ch}
+a{color:var(--net);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--net);outline-offset:3px;border-radius:2px}
+.w{max-width:1200px;margin:auto;padding-inline:clamp(18px,4vw,40px)}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:10px;z-index:9}
+.top{background:var(--bus)}
+.top .w{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 24px;padding-block:14px}
+.logo{font-weight:900;font-size:1.5rem;letter-spacing:-.03em;color:var(--ink);text-decoration:none;padding-block:6px}
+.top nav{display:flex;flex-wrap:wrap;margin-inline:-12px}
+.top nav a{color:var(--ink);font-weight:700;text-decoration:none;padding:9px 12px}
+.top nav a:hover,.top nav a[aria-current]{text-decoration:underline;text-decoration-thickness:3px}
+.btn{display:inline-block;background:var(--ink);color:#fff;font-weight:800;text-decoration:none;padding:13px 22px;border-radius:4px}
+.btn:hover{background:#000}
+.hero{background:var(--bus);overflow:hidden}
+.hero .w{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:20px 48px;align-items:end;padding-block:26px 10px}
+.hero .say{display:grid;gap:18px;justify-items:start;font-size:1.12rem;font-weight:600;line-height:1.5}
+.scene{display:block;width:100%;height:auto}
+.scene .cable{fill:none;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;transition:opacity .2s}
+.scene[data-on] .cable{opacity:.13}
+.scene[data-on=net] .net,.scene[data-on=sec] .sec,.scene[data-on=edu] .edu,.scene[data-on=srv] .srv,.scene[data-on=cld] .cld,.scene[data-on=mon] .mon{opacity:1;stroke-width:8;stroke-dasharray:16 9;animation:run .7s linear infinite}
+@keyframes run{to{stroke-dashoffset:-25}}
+section{padding-block:clamp(48px,7vw,84px)}
+.svc{padding-top:44px}
+.svc ul{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 40px}
+.svc li{display:grid;gap:8px;align-content:start}
+.svc h3{display:flex;align-items:center;gap:12px}
+.svc svg{width:44px;height:22px;flex:none}
+.who{background:var(--ink);color:#fff}
+.who .g{display:grid;grid-template-columns:1fr 1fr;gap:40px 64px;margin-top:32px}
+.who h3{font-size:1.5rem;color:var(--bus);margin-bottom:10px}
+.who ul{margin:18px 0 0;padding:0;list-style:none}
+.who li{border-top:1px solid #4b5465;padding:12px 0}
+.how ol{margin:44px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));counter-reset:n}
+.how li{counter-increment:n;padding:28px 24px 0 0;border-top:6px solid var(--net);position:relative;display:grid;gap:8px;align-content:start}
+.how li::before{content:counter(n);position:absolute;top:-20px;left:0;width:34px;height:34px;border-radius:50%;background:var(--net);color:#fff;font-weight:800;display:grid;place-items:center;line-height:1}
+.about{background:#eaf0fb}
+.about .w,.latest .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:20px 56px}
+.about p+p{margin-top:16px}.about div p{font-size:1.12rem}
+.posts{list-style:none;margin:0;padding:0}
+.posts li{padding:0 0 26px}.posts li+li{border-top:1px solid var(--rule);padding-top:26px}
+.posts h3{font-size:1.45rem;margin-bottom:8px}.posts h3 a{color:var(--ink)}
+time{color:var(--soft);font-size:.94rem}
+.talk{background:var(--bus)}
+.talk .w{display:grid;gap:18px;justify-items:start}
+.talk .addr{font-size:clamp(1.25rem,4.6vw,2.5rem);font-weight:900;color:var(--ink);letter-spacing:-.02em;overflow-wrap:anywhere;line-height:1.2}
+.talk p{font-weight:600}
+footer{background:var(--ink);color:#fff;font-size:.95rem}
+footer .w{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between;padding-block:26px}
+footer a{color:#fff}
+.head{background:var(--bus);padding-block:34px 44px}
+.head .w{display:grid;gap:14px}.head h1{max-width:20ch}.head p{font-weight:600;font-size:1.12rem}.head time{color:var(--ink);font-size:inherit}
+.art{padding-block:52px 72px}
+.art .w,.post .head .w{max-width:780px}
+.art p,.art li{font-size:1.1rem;line-height:1.7}
+.art p{margin:0 0 20px}.art h2{font-size:1.55rem;margin:40px 0 12px}
+.art li{margin-bottom:10px}.art ul{padding-left:24px;margin:0 0 20px}
+.art .back{margin-top:44px;border-top:1px solid var(--rule);padding-top:20px}
+@media(max-width:900px){.hero .w,.about .w,.latest .w{grid-template-columns:1fr}.svc ul{grid-template-columns:1fr 1fr}.how ol{grid-template-columns:1fr;border-left:6px solid var(--net);margin-left:17px}.how li{border:0;padding:0 0 30px 34px}.how li:last-child{padding-bottom:0}.how li::before{top:-3px;left:-20px}}
+@media(max-width:640px){.svc ul,.who .g{grid-template-columns:1fr}.scene{width:150%;margin-left:-25%}.top nav{margin-inline:-7px}.top nav a{padding:9px 7px;font-size:16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
