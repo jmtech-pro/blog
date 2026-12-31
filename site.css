@@ -44,6 +44,8 @@ section{padding-block:clamp(48px,7vw,84px)}
 .how ol{margin:44px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));counter-reset:n}
 .how li{counter-increment:n;padding:28px 24px 0 0;border-top:6px solid var(--net);position:relative;display:grid;gap:8px;align-content:start}
 .how li::before{content:counter(n);position:absolute;top:-20px;left:0;width:34px;height:34px;border-radius:50%;background:var(--net);color:#fff;font-weight:800;display:grid;place-items:center;line-height:1}
+.keep{margin-top:48px;background:var(--net);color:#fff;border-radius:4px;padding:clamp(24px,3.5vw,40px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:14px 48px}
+.keep h3{font-size:clamp(1.4rem,2.6vw,1.9rem)}.keep a{display:inline-block;margin-top:14px;padding-block:6px;color:#fff;font-weight:800}.keep :focus-visible{outline-color:#fff}
 .about{background:#eaf0fb}
 .about .w,.partners .w,.latest .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:20px 56px}
 .about p+p{margin-top:16px}.about div p{font-size:1.12rem}
@@ -74,6 +76,6 @@ footer a{color:#fff}
 .art p{margin:0 0 20px}.art h2{font-size:1.55rem;margin:40px 0 12px}
 .art li{margin-bottom:10px}.art ul{padding-left:24px;margin:0 0 20px}
 .art .back{margin-top:44px;border-top:1px solid var(--rule);padding-top:20px}
-@media(max-width:900px){.hero .w,.about .w,.partners .w,.latest .w{grid-template-columns:1fr}.svc ul{grid-template-columns:1fr 1fr}.how ol{grid-template-columns:1fr;border-left:6px solid var(--net);margin-left:17px}.how li{border:0;padding:0 0 30px 34px}.how li:last-child{padding-bottom:0}.how li::before{top:-3px;left:-20px}}
+@media(max-width:900px){.hero .w,.keep,.about .w,.partners .w,.latest .w{grid-template-columns:1fr}.svc ul{grid-template-columns:1fr 1fr}.how ol{grid-template-columns:1fr;border-left:6px solid var(--net);margin-left:17px}.how li{border:0;padding:0 0 30px 34px}.how li:last-child{padding-bottom:0}.how li::before{top:-3px;left:-20px}}
 @media(max-width:640px){.svc ul,.who .g,.talk form{grid-template-columns:1fr}.scene{width:150%;margin-left:-25%}.top nav{margin-inline:-7px}.top nav a{padding:9px 7px;font-size:16px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
